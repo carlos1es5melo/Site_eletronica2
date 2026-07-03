@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: 80px 1fr 60px;
+    grid-template-columns: 200px 1fr; 
+    grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+    background-color: #ffffff;
+    gap: 10px;
+}
+
+header {
+    grid-area: header;
+    background: #111111;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+aside {
+    border-top-right-radius: 10px ;
+    border-bottom-right-radius: 10px ;
+    grid-area: sidebar;
+    background: #f4f4f4;
+    padding: 20px;
+    box-shadow: 0 0 15px 5px rgba(17, 17, 17, 0.2);
+}
+
+main {
+    box-shadow: 0 0 15px 5px rgba(17, 17, 17, 0.2);
+    border-top-left-radius: 10px ;
+    border-bottom-left-radius: 10px ;
+    grid-area: main;
+    background: #ffffff;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+h1{
+    padding: 10px;
+    border-bottom: solid rgba(0, 0, 0, 0.452);
+}
+
+main h1 {
+    color: #111111;
+    margin-bottom: 10px;
+}
+
+main p {
+    color: #444444;
+    line-height: 1.5;
+    text-align: center;
+    max-width: 500px;
+}
+
+footer {
+    grid-area: footer;
+    background: #111111;
+    color: #aaaaaa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.side-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.item a {
+    color: #333333;
+    text-decoration: none;
+    display: block;
+    padding: 8px 12px;
+}
+
+.item a:hover {
+    background-color: #dddddd;
+}
+
+select, input, button {
+    padding: 8px;
+    border: 1px solid #cccccc;
+    background-color: #ffffff;
+    color: #333333;
+    width: 200px;
+}
+
+button {
+    background-color: #0066cc;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #004499;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+th {
+    background-color: #eaeaea;
+    color: #111111;
+    font-weight: 600;
+}
+
+
+.table-container a {
+    background: none;
+    padding: 0;
+    display: inline-block;
+}
+
+
+.table-link {
+    color: #0066cc; 
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.table-link:hover {
+    color: #004499;
+    text-decoration: none;
+}
+
+.table-link.btn-whatsapp:hover {
+    color: #1ebd59;
+    text-decoration: underline;
+}
+
+
+h2{
+    border-bottom: solid #444444;
+    padding: 10px;
+}
+
+nav{
+    max-width: 600px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-left: solid #8d8d8d;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+a{
+    padding: 10px;
+    background: #f4f4f4;
+    text-decoration: none;
+    color: gray;
+    transition: 0.2s;;
+}
+
+a:hover{
+    background-color: #aaaaaa;
+}
+
+.sidebar {
+    display: block;
+    width: 100%; /* Faz o botão ocupar todo o espaço disponível na sidebar */
+    background: none;
+    border: none;
+    text-decoration: none;
+    color: #333333;
+    font-weight: bold;
+    transition: 0.2s;
+    text-align: center;
+}
+
+.sidebar:hover {
+    background-color: #a1a1a1;
+    color: #ffffff;
+}
+
+.conceitos{
+    background: #f4f4f4;
+    text-align: center;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border-radius: 10px;
+    box-shadow: 0 0 25px 3px rgba(17, 17, 17, 0.2);
+    max-width: 600px;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.conceitos:hover{
+    background: #dbdbdb;
+    padding: 50px;
+    width: 650;
+}
+
+img{
+    width: 250px;
+}
+
+section{
+    display: none;
+    gap: 10px;
+}
+
+section.active{
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza os itens na tela */
+    gap: 30px;          /* O gap que você queria para separar os conceitos! */
+    width: 100%;
+
+}
+
+@media (max-width: 700px) {
+    body {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto 1fr auto 60px;
+        grid-template-areas:
+            "header"
+            "main"
+            "sidebar"
+            "footer";
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    .side-content {
+        flex-direction: row;       
+        flex-wrap: wrap;           
+        justify-content: center;   
+        gap: 6px;
+    }
+
+    .item a {
+        background-color: #eaeaea;
+    }
+    
+    select, input, button {
+        width: auto;              
+        flex: 1 1 140px;           
+        max-width: 1
+    }
+}

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo Grid</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/script.js"defer></script>
+</head>
+<body>
+    <header>Sistema de medição de grandezas físicas</header>
+    <aside>
+        <div class="side-content">
+            <div class="item "><button class="sidebar" onclick="navegar('menu')">Menu</button></div>
+            <div class="item "><button class="sidebar" onclick="navegar('aplicacoes')">Aplicações</button></div>
+            <div class="item "><button class="sidebar" onclick="navegar('conceitos')">Conceitos</button></div>
+            <div class="item "><button class="sidebar" onclick="navegar('contato')">Contato</button></div>
+        </div>
+    </aside>
+    <main>
+        <section id="menu" class="active">
+            <h1>Conteúdo Principal</h1>
+            <p>Nesse site serão apresentadas as pesquisas da S.A - Situação de aprendizagem - sobre o conteúdo de eletrônica aplicada. Para acessar o conteúdo é só selecionar o que você deseja ver na side bar a esquerda da tela ( Para computador) ou na parte inferior da tela </p>
+        </section>
+        
+        <section id="aplicacoes">
+
+            <h1>Esquemas Elétricos e Aplicações</h1>
+            
+            <nav>
+                <a href="#disjuntor">Disjuntor</a>
+                <a href="#contator">Contator</a>
+                <a href="#btn_pulso">Botão de pulso</a>
+                <a href="#chave_m">Chave Manopla</a>
+                <a href="#sensor_fim">Sensor Fim de curso</a>
+                <a href="#motor">Motor</a>
+                <a href="#rele_temp">Relé temporizador</a>
+                <a href="#disjuntor_motor">Disjuntor Motor</a>
+                <a href="#rele_termico">Relé térmico</a>
+                <a href="#multimetro">Múltimetro</a>
+            </nav>
+
+            <div class="conceitos" id="disjuntor">
+                <h2>Disjuntor</h2>
+                <h3>Onde é utilizado</h3>
+                <p>No quadro de distribuição principal da sua casa ou na entrada de força de um painel elétrico industrial.</p>
+                <h3>Como é utilizado no esquema</h3>
+                <p>Ele monitora a corrente elétrica que passa pelos fios. Se houver um curto-circuito ou uma sobrecarga (muitos aparelhos ligados ao mesmo tempo), ele desarma e corta a energia automaticamente para evitar que a fiação pegue fogo.</p>
+                <img src="./img/diagrama_disjuntor.png" alt="Esquema elétrico de ligação de um disjuntor">
+            </div>
+
+            <div class="conceitos" id="contator">
+                <h2>Contator</h2>
+                <h3>Onde é utilizado</h3>
+                <p>Em painéis de comando de bombas de água, compressores de ar e partidas de motores elétricos.</p>
+                <h3>Como é utilizado no esquema</h3>
+                <p>Funciona como uma chave liga/desliga acionada por eletromagnetismo. Quando uma baixa corrente energiza sua bobina interna (bornes A1 e A2), ela fecha contatos robustos para permitir a passagem de correntes muito mais altas e perigosas com total segurança.</p>
+                <video src="./img/diagrama_push_button.mp4" controls></video>
+            </div>
+            
+            <div class="conceitos" id="btn_pulso">
+                <h2>Botão de Pulso</h2>
+                <h3>Onde é utilizado</h3>
+                <p>No comando de partida de máquinas (botão verde de "Ligar" ou "Start") e campainhas residenciais.</p>
+                <h3>Como é utilizado no esquema</h3>
+                <p>Ele só altera o circuito enquanto você mantém o dedo pressionado. Ao soltar, uma mola interna faz ele voltar instantaneamente para a posição original, interrompendo o sinal manual. Utiliza símbolos de contatos Normalmente Abertos (NA) ou Fechados (NF).</p>
+                <video src="./img/diagrama_push_button.mp4" controls></video>
+            </div>
+
+            <div class="conceitos" id="chave_m">
+                <h2>Chave Manopla</h2>
+                <h3>Onde é utilizado</h3>
+                <p>Chaves seletoras de "Manual / Automático", botões de Emergência (tipo cogumelo) e chaves liga/desliga de painéis.</p>
+                <h3>Como é utilizado no esquema</h3>
+                <p>Ao ser girada ou acionada, ela muda o estado do circuito e fica travada fisicamente nessa nova posição. Os contatos só voltam ao estado inicial quando o operador vai lá e gira a chave de volta.</p>
+                <video src="./img/diagrama_manopla.mp4" controls></video>
+            </div>
+
+            <div class="conceitos" id="sensor_fim">
+                <h2>Sensor Fim de Curso</h2>
+                <h3>Onde é utilizado</h3>
+                <p>Portões eletrônicos residenciais (para saber quando o portão abriu ou fechou totalmente), elevadores e esteiras industriais.</p>
+                <h3>Como é utilizado no esquema</h3>
+                <p>Ele é fixado no limite do movimento de uma máquina. Quando a parte móvel encosta fisicamente na alavanca ou rolete do sensor, ele abre ou fecha um contato elétrico que avisa o comando para parar o motor imediatamente.</p>
+                <img src="../img/esquema_sensor_fim.png" alt="Diagrama elétrico de ligação de um sensor fim de curso mecânico">
+            </div>
+
+            <div class="conceitos" id="motor">
+                <h2>Motor Elétrico de Indução Trifásico</h2>
+                <h3>Onde é utilizado</h3>
+                <p>Em praticamente toda a indústria: exaustores, esteiras rolantes, bombas hidráulicas de prédios e tornos mecânicos.</p>
+                <h3>Como é utilizado no esquema</h3>
+                <p>Ele recebe a energia elétrica trifásica em suas bobinas fixas (U1, V1, W1), gerando um campo magnético giratório. No esquema técnico, mostra-se o fechamento dos bornes em Estrela (380V) ou Triângulo (220V).</p>
+                <img src="../img/esquema_fechamento_motor.png" alt="Diagrama de fechamento de motor trifásico estrela e triângulo">
+            </div>
+
+            <div class="conceitos" id="rele_temp">
+                <h2>Relé Temporizador</h2>
+                <h3>Onde é utilizado</h3>
+                <p>Sistemas de semáforo de trânsito simples, iluminação de corredores de prédios (minuteria) ou na transição de uma partida Estrela-Triângulo de um motor.</p>
+                <h3>Como é utilizado no esquema</h3>
+                <p>Ele conta um tempo predefinido pelo usuário em seu botão giratório. Assim que esse tempo acaba, ele aciona seus contatos temporizados internos para ligar ou desligar outros componentes do circuito de comando.</p>
+                <img src="../img/esquema_rele_temporizador.png" alt="Diagrama dos contatos temporizados de um relé de tempo">
+            </div>
+
+            <div class="conceitos" id="disjuntor_motor">
+                <h2>Disjuntor Motor</h2>
+                <h3>Onde é utilizado</h3>
+                <p>Na proteção individual de motores elétricos industriais instalados em painéis de comando.</p>
+                <h3>Como é utilizado no esquema</h3>
+                <p>Ele protege o motor contra curtos e sobrecargas através de um ajuste preciso de corrente. No diagrama, ele fica posicionado logo na entrada do circuito de força, antes do contator.</p>
+                <img src="../img/esquema_disjuntor_motor.png" alt="Símbolo e ligação de um disjuntor motor trifásico">
+            </div>
+
+            <div class="conceitos" id="rele_termico">
+                <h2>Relé Térmico</h2>
+                <h3>Onde é utilizado</h3>
+                <p>Sempre acoplado logo abaixo de um contator na alimentação de motores elétricos.</p>
+                <h3>Como é utilizado no esquema</h3>
+                <p>Se o motor trabalhar forçado e a corrente subir além do limite, suas lâminas bimetálicas aquecem e dobram. Isso aciona os contatos auxiliares (95-96 NF e 97-98 NA) no circuito de comando, cortando a energia do contator e interrompendo o circuito.</p>
+                <img src="../img/esquema_rele_termico.png" alt="Diagrama de ligação dos contatos auxiliares do relé térmico">
+            </div>
+
+            <div class="conceitos" id="multimetro">
+                <h2>Multímetro</h2>
+                <h3>Onde é utilizado</h3>
+                <p>Na bancada de manutenção, testes de tomadas, diagnóstico de painéis elétricos e busca por defeitos.</p>
+                <h3>Como é utilizado no esquema</h3>
+                <p>Em diagramas de teste, ele mostra como conectar as pontas de prova: em paralelo com o circuito para medir Tensão (V), em série para medir Corrente (A) ou isolado dos componentes para medir Resistência (Ω).</p>
+                <img src="../img/esquema_medicao_multimetro.png" alt="Diagrama de ligação correta do multímetro em circuitos elétricos">
+            </div>
+            
+        </section>
+
+        <section id="conceitos">
+            <nav>
+                <a href="#disjuntor">Disjuntor</a>
+                <a href="#contator">Contator</a>
+                <a href="#btn_pulso">Botão de pulso</a>
+                <a href="#chave_m">Chave Manopla</a>
+                <a href="#sensor_fim">Sensor Fim de curso</a>
+                <a href="#motor">Motor</a>
+                <a href="#rele_temp">Relé temporizador</a>
+                <a href="#disjuntor_motor">Disjuntor Motor</a>
+                <a href="#rele_termico">Relé térmico</a>
+                <a href="#multimetro">Múltimetro</a>
+            </nav>
+
+            <div class="conceitos" id="disjuntor">
+                <h2>Disjuntor</h2>
+                <p>É um dispositivo de manobra e proteção termo-magnética do circuito elétrico. Ele monitora a corrente e desarma (abre o circuito) automaticamente quando detecta uma sobrecarga (aquecimento lento) ou um curto-circuito (pico abrupto de corrente). É um elemento de proteção da fiação, não da carga diretamente.</p>
+                <img src="../img/disjuntor.png" alt="">
+            </div>
+            <div class="conceitos" id="contator">
+                <h2>Contator</h2>
+                <p>É um dispositivo eletromecânico que funciona como uma chave acionada magneticamente. Ele possui uma bobina interna que, quando energizada, cria um campo magnético que atrai os contatos elétricos, fechando-os para permitir a passagem de correntes elevadas (circuitos de potência) a partir de correntes baixas (circuitos de comando).</p>
+                <img src="../img/contator.png" alt="">
+            </div>
+            <div class="conceitos" id="btn_pulso">
+                <h2>Botão de Pulso (Botoeira)</h2>
+                <p>É um dispositivo de comando manual que não possui retenção mecânica. Ou seja, ele só altera o estado dos seus contatos (abre ou fecha) enquanto estiver sendo pressionado. Ao soltar o botão, ele retorna à posição original graças a uma mola interna.</p>
+                <img src="../img/btn_pulso.png" alt="">
+            </div>
+            <div class="conceitos" id="chave_m">
+                <h2>Chave Manopla ou Retenção</h2>
+                <p>Ao contrário do botão de pulso, a chave com retenção (ou manopla rotativa) muda de estado e permanece na nova posição mesmo depois que o operador retira a mão. Ela exige uma nova ação manual para voltar à posição inicial.</p>
+                <img src="../img/chave_m.png" alt="">
+            </div>
+            <div class="conceitos" id="sensor_fim">
+                <h2>Sensor Fim de Curso</h2>
+                <p>É um dispositivo eletromecânico que detecta a presença física ou o posicionamento de um objeto em movimento. Ele possui uma haste, rolete ou alavanca que, ao ser tocada mecanicamente pela máquina, altera o estado de seus contatos elétricos.</p>
+                <img src="../img/chave_fim.png" alt="">
+            </div>
+            <div class="conceitos" id="motor">
+                <h2>Motor Elétrico de Indução Trifásico</h2>
+                <p>É uma máquina elétrica que converte energia elétrica trifásica em energia mecânica (rotação). Ele funciona com base nos princípios do eletromagnetismo, onde as correntes nas bobinas do estator criam um campo magnético giratório que "induz" uma corrente no rotor, fazendo-o girar sem a necessidade de escovas físicas.</p>
+                <img src="../img/motor_trifasico.png" alt="">
+            </div>
+            <div class="conceitos" id="rele_temp">
+                <h2>Relé Temporizador</h2>
+                <p>É um dispositivo que introduz um atraso de tempo predeterminado na abertura ou fechamento de seus contatos elétricos. Pode ser do tipo "Retardo na Energização" (espera um tempo para ligar após receber energia) ou "Retardo na Desenergização" (espera um tempo para desligar).</p>
+                <img src="../img/rele_temp.png" alt="">
+            </div>
+            <div class="conceitos" id="disjuntor_motor">
+                <h2>Disjuntor Motor</h2>
+                <p>É um dispositivo magnetotérmico robusto focado especificamente na proteção integral de motores elétricos. Ele une as funções de um disjuntor comum (proteção contra curto-circuito) com as de um relé térmico (proteção contra sobrecarga ajustável) em um único componente, suportando os picos de corrente da partida do motor sem desarmar.</p>
+                <img src="../img/disjuntor_motor.png" alt="">
+            </div>
+            <div class="conceitos" id="rele_termico">
+                <h2>Relé Térmico</h2>
+                <p>É um dispositivo de proteção que atua por efeito térmico (geralmente lâminas bimetálicas). Ele monitora a corrente que vai para o motor. Se o motor trabalhar forçado e a corrente subir um pouco além do limite por muito tempo, as lâminas se aquecem, dobram e abrem o circuito de comando, desligando o contator. Nota: Ele não protege contra curto-circuito.</p>
+                <img src="../img/rele_term.png" alt="">
+            </div>
+            <div class="conceitos" id="multimetro">
+                <h2>Multímetro</h2>
+                <p>É o instrumento de medição essencial para eletricistas e técnicos. Ele combina várias funções de medição em um único aparelho, sendo capaz de medir Tensão (Voltímetro), Corrente (Amperímetro), Resistência (Ohmeímetro) e continuidade elétrica.</p>
+                <img src="../img/multimetro.png" alt="">
+            </div>
+        </section>
+
+        <section id="contato">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Plataforma</th>
+                            <th>Usuário / Identificação</th>
+                            <th>Ação</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>GitHub</strong></td>
+                            <td>carlos1es5melo</td>
+                            <td>
+                                <a href="https://github.com/carlos1es5melo" class="table-link" target="_blank" rel="noopener noreferrer">Ver Repositórios</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Instagram</strong></td>
+                            <td>carlosedd._</td>
+                            <td>
+                                <a href="https://instagram.com/carlosedd._" class="table-link" target="_blank" rel="noopener noreferrer">Acessar Perfil</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>WhatsApp</strong></td>
+                            <td>(48) 99810-9985</td> <td>
+                                <a href="https://wa.me/5548998109985" class="table-link" target="_blank" rel="noopener noreferrer">Iniciar Conversa</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            
+        </section>
+
+    </main>
+    <footer>Feito por &copy; Carlos</footer>
+</body>
+</html>
